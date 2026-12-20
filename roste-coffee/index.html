@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Roste Coffee · Esentepe – Örnek tasarım</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f1ee;--dark:#1a1a22;--dark2:#2c2c3a;--acc:#c9b6ea;--acc2:#8fc3b4;--soft:#e8e4de;--ink:#1c1c24;--muted:#66636e}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}a{color:inherit}
+.demo{position:fixed;left:12px;bottom:12px;z-index:50;font-size:11px;padding:6px 12px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(8px)}
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;transition:background .3s}
+nav.solid{background:color-mix(in srgb,var(--dark) 92%,transparent);backdrop-filter:blur(8px)}
+.logo{font-family:"Lora",serif;font-weight:800;font-size:24px;color:#fff;text-decoration:none}
+nav .links{display:none;gap:22px;color:rgba(255,255,255,.85);font-size:14px}nav .links a{text-decoration:none}
+@media(min-width:860px){nav .links{display:flex}}
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 24px 70px;color:#fff;position:relative;overflow:hidden;
+ background:radial-gradient(900px 520px at 85% 15%,color-mix(in srgb,var(--acc2) 45%,transparent),transparent 60%),radial-gradient(800px 560px at 5% 95%,color-mix(in srgb,var(--acc) 45%,transparent),transparent 60%),linear-gradient(160deg,var(--dark2),var(--dark))}
+.hgrid{max-width:1140px;margin:0 auto;width:100%;display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hgrid{grid-template-columns:1.1fr .9fr}}
+.kicker{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--acc2)}
+.hero h1{font-family:"Lora",serif;font-weight:800;font-size:clamp(50px,9vw,108px);line-height:.95;margin:16px 0}
+.hero h1 i{color:var(--acc2);font-style:italic}
+.hero p{font-size:19px;opacity:.9;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.a{background:linear-gradient(90deg,var(--acc),var(--acc2));color:var(--dark);box-shadow:0 12px 30px color-mix(in srgb,var(--acc) 40%,transparent)}
+.btn.o{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+section{padding:96px 24px}.wrap{max-width:1140px;margin:0 auto}
+.label{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--acc);font-weight:800}
+h2{font-family:"Lora",serif;font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1.05;margin:10px 0 16px}
+.lead{color:var(--muted);font-size:18px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px;max-width:560px}
+.stat{background:var(--soft);border-radius:20px;padding:18px;text-align:center}
+.stat b{display:block;font-family:"Lora",serif;font-size:26px;color:var(--acc)}.stat span{font-size:13px;color:var(--muted)}
+.feat{display:grid;gap:18px;margin-top:40px}@media(min-width:820px){.feat{grid-template-columns:repeat(3,1fr)}}
+.fc{border-radius:28px;padding:30px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden;transition:transform .35s}
+.fc:hover{transform:translateY(-8px)}.fc .em{font-size:44px}.fc h3{font-family:"Lora",serif;font-size:28px}.fc p{opacity:.88}
+.fc::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-60px;top:-60px;background:rgba(255,255,255,.1)}
+.f1{background:linear-gradient(150deg,var(--dark2),var(--dark))}.f2{background:linear-gradient(150deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#000))}.f3{background:linear-gradient(150deg,var(--acc2),color-mix(in srgb,var(--acc2) 50%,#000))}
+.msec{background:var(--soft);border-radius:44px}
+.mgrid{display:grid;gap:14px;margin-top:30px}@media(min-width:760px){.mgrid{grid-template-columns:repeat(2,1fr)}}
+.mi{display:flex;align-items:center;gap:16px;background:var(--bg);border-radius:20px;padding:16px 18px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.mi .ic{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 30%,transparent),color-mix(in srgb,var(--acc2) 30%,transparent))}
+.mi b{display:block;font-size:17px}.mi span{font-size:13px;color:var(--muted)}
+.mi em{margin-left:auto;font-style:normal;font-size:12px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc) 18%,transparent);white-space:nowrap}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+.qr-sec{display:grid;gap:30px;align-items:center}@media(min-width:820px){.qr-sec{grid-template-columns:1fr auto}}
+.qr{width:210px;height:210px;background:#fff;border-radius:24px;padding:16px;box-shadow:0 16px 40px rgba(0,0,0,.15);margin:auto}
+.qr canvas{width:100%;height:100%;image-rendering:pixelated}.qrcap{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
+.visit{display:grid;gap:20px}@media(min-width:860px){.visit{grid-template-columns:1fr 1.2fr}}
+.vbox{background:var(--dark);color:#fff;border-radius:30px;padding:34px}.vbox .label{color:var(--acc2)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.map{border-radius:30px;overflow:hidden;min-height:320px}.map iframe{width:100%;height:100%;min-height:320px;border:0}
+footer{text-align:center;padding:40px 24px 110px;color:var(--muted);font-size:13px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:45;display:flex;gap:10px}
+.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.fab .wa{background:#25d366}.fab .tel{background:var(--dark2)}.fab .map{background:var(--acc);min-height:0;border-radius:50%}.fab svg{width:26px;height:26px;fill:#fff}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.art-sea{position:relative;width:min(78vw,420px);aspect-ratio:1;margin:auto;border-radius:50%;overflow:hidden;background:linear-gradient(180deg,#f4c9d6 0%,#c9b6ea 38%,#7fb3e6 60%)}
+.sun{position:absolute;left:32%;top:24%;width:36%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff3e8,#ffd9e2 60%,transparent 72%);animation:rise 8s ease-in-out infinite}
+@keyframes rise{50%{transform:translateY(-10px)}}
+.wave{position:absolute;left:-20%;right:-20%;height:30%;border-radius:45%}
+.w1{bottom:16%;background:#3f7fbf;animation:sway 6s ease-in-out infinite}
+.w2{bottom:2%;background:#2a5f99;animation:sway 7s ease-in-out infinite reverse}
+.w3{bottom:-12%;background:#173d6b}
+@keyframes sway{50%{transform:translateX(6%)}}
+.boat{position:absolute;left:58%;bottom:42%;width:14%;height:5%;background:#fff;border-radius:0 0 40% 40%;animation:sway 6s ease-in-out infinite}
+.boat::after{content:"";position:absolute;left:40%;bottom:100%;border-left:14px solid transparent;border-bottom:26px solid #fff}
+</style></head><body>
+<div class="demo">Örnek tasarım — Roste Coffee için</div>
+<nav id="nav"><a class="logo" href="#">Roste Coffee</a><div class="links"><a href="#biz">Biz</a><a href="#menu">Menü</a><a href="#ziyaret">Ziyaret</a></div></nav>
+<header class="hero"><div class="hgrid">
+ <div class="reveal in"><span class="kicker">Esentepe · Nilüfer · Bursa</span><h1>Roste <i>Coffee</i></h1><p>Refined coffee. Timeless space. Sabahın erken saatinden gecenin geç saatine kadar özenli kahve.</p>
+ <div class="cta"><a class="btn a" href="#menu">Menüyü gör</a><a class="btn o" href="https://www.instagram.com/rostecoffee_/">Instagram</a></div></div>
+ <div class="reveal in"><div class="art-sea" aria-hidden="true"><div class="sun"></div>
+  <div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div>
+  <div class="boat"></div></div></div></div></header>
+<section id="biz"><div class="wrap">
+ <div class="reveal"><div class="label">Hakkımızda</div><h2>Sade, şık, zamansız.</h2><p class="lead">Roste Coffee, Esentepe&#x27;de sabah 08:00&#x27;den gece 03:00&#x27;e kadar açık, sakin ve şık bir kahve durağı. Özenle demlenen kahveler, rahat oturma alanı ve misafirlerinden tam puan alan bir hizmet.</p>
+ <div class="stats"><div class="stat"><b>5,0</b><span>Google puanı</span></div><div class="stat"><b>08–03</b><span>Açık</span></div><div class="stat"><b>40+</b><span>Yorum</span></div></div></div>
+ <div class="feat"><div class="fc f1 reveal"><div class="em">☕</div><div><h3>Refined Coffee</h3><p>Özenle seçilmiş, özenle demlenmiş.</p></div></div><div class="fc f2 reveal"><div class="em">🌙</div><div><h3>Gece Geç Saat</h3><p>Gece 03:00&#x27;e kadar açık.</p></div></div><div class="fc f3 reveal"><div class="em">🪑</div><div><h3>Zamansız Mekan</h3><p>Sade ve rahat bir oturma alanı.</p></div></div></div></div></section>
+<section id="menu"><div class="wrap msec" style="padding:56px 30px">
+ <div class="reveal"><div class="label">Menü</div><h2>Masaya ne gelsin?</h2></div>
+ <div class="mgrid"><div class="mi reveal"><div class="ic">☕</div><div><b>Espresso</b><span>Örnek ürün</span></div><em>Örnek ürün</em></div><div class="mi reveal"><div class="ic">🫖</div><div><b>Flat White</b><span>Örnek ürün</span></div><em>Örnek ürün</em></div><div class="mi reveal"><div class="ic">🍳</div><div><b>Latte</b><span>Sıcak ya da soğuk</span></div><em>Örnek ürün</em></div><div class="mi reveal"><div class="ic">🥗</div><div><b>Filtre Kahve</b><span>Örnek ürün</span></div><em>Örnek ürün</em></div><div class="mi reveal"><div class="ic">🍰</div><div><b>Günün Tatlısı</b><span>Örnek ürün</span></div><em>Örnek ürün</em></div><div class="mi reveal"><div class="ic">🥪</div><div><b>Çay</b><span>Örnek ürün</span></div><em>Örnek ürün</em></div></div>
+ <p class="note">Ürünler örnektir; kafenin gerçek menüsü ve fiyatları eklenecektir.</p></div></section>
+<section><div class="wrap qr-sec">
+ <div class="reveal"><div class="label">QR menü</div><h2>Masadan okut,<br>menü cebinde.</h2><p class="lead">Masalardaki kodu okutan misafir güncel menüyü ve fiyatları telefonunda görür. Fiyat değişince yeni menü bastırmaya gerek kalmaz.</p></div>
+ <div><div class="qr"><canvas id="qr" width="29" height="29" aria-label="Örnek QR kod görseli"></canvas></div><div class="qrcap">Görsel örnektir</div></div></div></section>
+<section id="ziyaret"><div class="wrap visit">
+ <div class="vbox reveal"><div class="label">Ziyaret</div><h2>Bizi bulun</h2><p style="opacity:.85;margin-bottom:16px">Esentepe Mah., Yeşil Sk. No:22<br>Nilüfer / Bursa</p><div class="row"><span>Her gün</span><b>08:00 – 03:00</b></div><div class="row"><span>Instagram</span><b><a href="https://www.instagram.com/rostecoffee_/">@rostecoffee_</a></b></div>
+ <div class="cta"><a class="btn a" href="https://www.google.com/maps/search/?api=1&amp;query=Roste%20Coffee%2C%20Ye%C5%9Fil%20Sk.%2022%2C%20Esentepe%2C%20Nil%C3%BCfer%2C%20Bursa">Yol tarifi al</a></div></div>
+ <div class="map reveal"><iframe loading="lazy" title="Harita" src="https://maps.google.com/maps?q=Roste%20Coffee%2C%20Ye%C5%9Fil%20Sk.%2022%2C%20Esentepe%2C%20Nil%C3%BCfer%2C%20Bursa&amp;output=embed"></iframe></div></div></section>
+<footer>© 2027 Roste Coffee · Esentepe, Bursa<br>Bu sayfa bir satış örneğidir, kafenin resmi sitesi değildir.</footer>
+<div class="fab"><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Roste%20Coffee%2C%20Ye%C5%9Fil%20Sk.%2022%2C%20Esentepe%2C%20Nil%C3%BCfer%2C%20Bursa" aria-label="Yol tarifi"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg></a></div>
+<script>
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+(function(){const c=document.getElementById('qr').getContext('2d'),n=29,col='#1a1a22';c.fillStyle='#fff';c.fillRect(0,0,n,n);c.fillStyle=col;
+let s=48;const r=()=>{s=(s*9301+49297)%233280;return s/233280};
+for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(r()>.52)c.fillRect(x,y,1,1);
+[[0,0],[n-7,0],[0,n-7]].forEach(([x,y])=>{c.fillStyle='#fff';c.fillRect(Math.max(0,x-1),Math.max(0,y-1),9,9);c.fillStyle=col;c.fillRect(x,y,7,7);c.fillStyle='#fff';c.fillRect(x+1,y+1,5,5);c.fillStyle=col;c.fillRect(x+2,y+2,3,3)})})();
+</script></body></html>
