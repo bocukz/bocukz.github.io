@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Caffè Due · Görükle – Örnek tasarım</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1d2b22;--forest2:#2c4033;--matcha:#7fa36a;--matcha2:#b7d1a3;--cream:#f6f2e9;--paper:#fffdf8;--lav:#b6a6d8;--ink:#1d2b22;--muted:#6c7a6f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+.demo{position:fixed;top:12px;right:12px;z-index:50;font-size:11px;padding:6px 12px;border-radius:99px;background:rgba(246,242,233,.85);border:1px solid rgba(127,163,106,.5);backdrop-filter:blur(8px);color:var(--muted)}
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;transition:background .3s}
+nav.solid{background:rgba(29,43,34,.92);backdrop-filter:blur(8px)}
+.logo{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:30px;color:var(--cream);text-decoration:none;letter-spacing:1px}
+nav .links{display:none;gap:22px;color:#dfe8d8;font-size:14px}
+nav .links a{text-decoration:none}
+@media(min-width:860px){nav .links{display:flex}}
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 24px 70px;color:var(--cream);position:relative;overflow:hidden;
+ background:radial-gradient(800px 500px at 85% 15%,rgba(182,166,216,.35),transparent 60%),radial-gradient(900px 600px at 10% 90%,rgba(127,163,106,.45),transparent 60%),linear-gradient(160deg,#2c4033,#141e17)}
+.blob{position:absolute;border-radius:42% 58% 63% 37%/41% 44% 56% 59%;filter:blur(1px);opacity:.5;animation:morph 14s ease-in-out infinite}
+.bl1{width:380px;height:380px;right:-80px;top:12%;background:linear-gradient(135deg,var(--matcha),#4f6f45)}
+.bl2{width:260px;height:260px;left:-70px;bottom:6%;background:linear-gradient(135deg,var(--lav),#7b68a8);animation-delay:-5s}
+@keyframes morph{0%,100%{border-radius:42% 58% 63% 37%/41% 44% 56% 59%;transform:rotate(0)}50%{border-radius:61% 39% 37% 63%/56% 62% 38% 44%;transform:rotate(25deg)}}
+.hgrid{position:relative;max-width:1140px;margin:0 auto;width:100%;display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hgrid{grid-template-columns:1.15fr .85fr}}
+.kicker{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--matcha2)}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(56px,10vw,120px);line-height:.9;margin:16px 0}
+.hero h1 i{color:var(--matcha2);font-weight:500}
+.hero p{font-size:19px;color:#dfe8d8;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.m{background:var(--matcha2);color:var(--forest);box-shadow:0 12px 30px rgba(127,163,106,.35)}
+.btn.o{border:1.5px solid rgba(246,242,233,.5);color:var(--cream)}
+/* glass illustration */
+.glass{position:relative;width:min(60vw,300px);aspect-ratio:.62;margin:auto}
+.cupg{position:absolute;inset:8% 10% 0;clip-path:polygon(4% 0,96% 0,84% 100%,16% 100%);background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.08));border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,.25)}
+.layer{position:absolute;left:0;right:0}
+.lm{bottom:0;height:52%;background:linear-gradient(180deg,#9cc07f,#6f9858)}
+.lw{bottom:52%;height:28%;background:linear-gradient(180deg,#fbf7ee,#e9e2d1);animation:swirl 5s ease-in-out infinite}
+@keyframes swirl{0%,100%{height:28%}50%{height:31%}}
+.ice{position:absolute;width:22%;aspect-ratio:1;border-radius:18%;background:rgba(255,255,255,.35);border:1px solid rgba(255,255,255,.5);animation:bob 4s ease-in-out infinite}
+.i1{left:22%;top:16%}.i2{left:52%;top:24%;animation-delay:-2s}
+@keyframes bob{50%{transform:translateY(8px) rotate(8deg)}}
+.straw{position:absolute;left:58%;top:-6%;width:7%;height:60%;background:linear-gradient(90deg,#c9bde6,#9f8cc8);border-radius:8px;transform:rotate(12deg)}
+.lbl{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-family:"Cormorant Garamond",serif;font-size:42px;font-weight:700;color:var(--forest);background:var(--cream);padding:2px 16px;border-radius:999px}
+section{padding:96px 24px}
+.wrap{max-width:1140px;margin:0 auto}
+.label{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--matcha);font-weight:800}
+h2{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(36px,5.5vw,60px);line-height:1.05;margin:10px 0 16px}
+.lead{color:var(--muted);font-size:18px;max-width:620px}
+.feat{display:grid;gap:18px;margin-top:40px}
+@media(min-width:820px){.feat{grid-template-columns:repeat(3,1fr)}}
+.fc{background:var(--paper);border-radius:28px;padding:30px;box-shadow:0 10px 30px rgba(29,43,34,.06);transition:transform .35s}
+.fc:hover{transform:translateY(-8px)}
+.fc .em{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;font-size:30px;margin-bottom:18px}
+.fc h3{font-family:"Cormorant Garamond",serif;font-size:30px}
+.fc p{color:var(--muted)}
+.g1{background:rgba(127,163,106,.18)}.g2{background:rgba(182,166,216,.25)}.g3{background:rgba(29,43,34,.08)}
+.menu-sec{background:var(--forest);color:var(--cream);border-radius:44px}
+.menu-sec h2{color:var(--cream)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+.tab{border:1px solid rgba(246,242,233,.3);background:transparent;color:var(--cream);padding:10px 20px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.tab.on{background:var(--matcha2);color:var(--forest);border-color:var(--matcha2);font-weight:800}
+.mgrid{display:grid;gap:4px 40px}
+@media(min-width:760px){.mgrid{grid-template-columns:repeat(2,1fr)}}
+.mi{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid rgba(246,242,233,.12)}
+.mi b{font-weight:600;font-size:17px}
+.mi .ln{flex:1;border-bottom:1px dotted rgba(246,242,233,.3);transform:translateY(-4px)}
+.mi .p{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:700;color:var(--matcha2)}
+.hide{display:none}
+.note{font-size:13px;color:#b9c6b5;margin-top:20px}
+.qr-sec{display:grid;gap:30px;align-items:center}
+@media(min-width:820px){.qr-sec{grid-template-columns:1fr auto}}
+.qr{width:210px;height:210px;background:#fff;border-radius:26px;padding:16px;box-shadow:0 16px 40px rgba(29,43,34,.15);margin:auto}
+.qr canvas{width:100%;height:100%;image-rendering:pixelated}
+.qrcap{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
+.visit{display:grid;gap:20px}
+@media(min-width:860px){.visit{grid-template-columns:1fr 1.2fr}}
+.vbox{background:var(--paper);border-radius:30px;padding:34px;box-shadow:0 10px 30px rgba(29,43,34,.06)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(29,43,34,.08)}
+.map{border-radius:30px;overflow:hidden;min-height:320px}
+.map iframe{width:100%;height:100%;min-height:320px;border:0}
+footer{text-align:center;padding:40px 24px 110px;color:var(--muted);font-size:13px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:45;display:flex;gap:10px}
+.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.fab .wa{background:#25d366}.fab .tel{background:var(--forest)}
+.fab svg{width:26px;height:26px;fill:#fff}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo">Örnek tasarım — Caffè Due için</div>
+<nav id="nav"><a class="logo" href="#">due</a><div class="links"><a href="#biz">Biz</a><a href="#menu">Menü</a><a href="#ziyaret">Ziyaret</a></div></nav>
+
+<header class="hero">
+  <div class="blob bl1"></div><div class="blob bl2"></div>
+  <div class="hgrid">
+    <div class="reveal in">
+      <span class="kicker">Görükle · Nilüfer · Bursa</span>
+      <h1>Caffè <i>Due</i></h1>
+      <p>Coffee, matcha &amp; little moments. Üçüncü nesil kahve, özel matcha tarifleri ve ev yapımı tatlılarla küçük ama güzel anlar.</p>
+      <div class="cta">
+        <a class="btn m" href="#menu">Menüyü keşfet</a>
+        <a class="btn o" href="https://wa.me/905455718159">WhatsApp</a>
+      </div>
+    </div>
+    <div class="glass reveal in" aria-hidden="true">
+      <div class="straw"></div>
+      <div class="cupg"><div class="layer lm"></div><div class="layer lw"></div><div class="ice i1"></div><div class="ice i2"></div></div>
+      <div class="lbl">due</div>
+    </div>
+  </div>
+</header>
+
+<section id="biz">
+  <div class="wrap">
+    <div class="reveal"><div class="label">Neden Due?</div><h2>Sakin bir köşe,<br>özenli bir fincan.</h2><p class="lead">Görükle'nin içinde, arkadaşla sohbet etmek ya da kendi başına bir mola vermek için huzurlu bir kafe. Kahveler V60 ve Chemex ile de demleniyor.</p></div>
+    <div class="feat">
+      <div class="fc reveal"><div class="em g1">🍵</div><h3>Matcha Bar</h3><p>Lavanta, mango, hurma kreması... Sekiz farklı matcha tarifi.</p></div>
+      <div class="fc reveal"><div class="em g2">☕</div><h3>Üçüncü Nesil</h3><p>V60, Chemex ve Japon usulü soğuk demleme.</p></div>
+      <div class="fc reveal"><div class="em g3">🍹</div><h3>Mocktail</h3><p>Jumanji, Fire Due, Hi! Berry ve ev yapımı limonatalar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap menu-sec" style="padding:56px 34px">
+    <div class="reveal"><div class="label" style="color:var(--matcha2)">Menü</div><h2>Bugün ne içsek?</h2></div>
+    <div class="tabs reveal">
+      <button class="tab on" data-t="k">Sıcak Kahveler</button>
+      <button class="tab" data-t="m">Matcha Bar</button>
+      <button class="tab" data-t="s">Soğuk &amp; Mocktail</button>
+      <button class="tab" data-t="y">Tatlı &amp; Sandviç</button>
+    </div>
+    <div class="mgrid" id="mgrid"></div>
+    <p class="note">Fiyatlar kafenin kendi PDF menüsünden alınmıştır (20 Aralık 2026'da bakıldı), kafeyle teyit edilecektir.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap qr-sec">
+    <div class="reveal"><div class="label">QR menü</div><h2>PDF yok,<br>bekleme yok.</h2><p class="lead">Masadaki kodu okutan misafir menüyü tek dokunuşla, telefona uygun şekilde açar. Fiyat değişince menü anında güncellenir.</p></div>
+    <div><div class="qr"><canvas id="qr" width="29" height="29" aria-label="Örnek QR kod görseli"></canvas></div><div class="qrcap">Görsel örnektir</div></div>
+  </div>
+</section>
+
+<section id="ziyaret">
+  <div class="wrap visit">
+    <div class="vbox reveal">
+      <div class="label">Ziyaret</div>
+      <h2>Bizi bulun</h2>
+      <p class="lead" style="margin-bottom:16px">Görükle, Gonca Sk. Oruç 9 Apt. No:3/A<br>16285 Nilüfer / Bursa</p>
+      <div class="row"><span>Her gün</span><b>12:00 – 24:00</b></div>
+      <div class="row"><span>Telefon</span><b><a href="tel:+905455718159">0545 571 81 59</a></b></div>
+      <div class="row"><span>Instagram</span><b><a href="https://www.instagram.com/caffedeldue/">@caffedeldue</a></b></div>
+      <div class="cta"><a class="btn m" href="https://www.google.com/maps/search/?api=1&amp;query=Caff%C3%A9%20del%20Due%20G%C3%B6r%C3%BCkle%20Bursa">Yol tarifi al</a></div>
+    </div>
+    <div class="map reveal"><iframe loading="lazy" title="Harita" src="https://maps.google.com/maps?q=Caff%C3%A9%20del%20Due%2C%20Gonca%20Sk.%2C%20G%C3%B6r%C3%BCkle%2C%20Nil%C3%BCfer%2C%20Bursa&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>© 2027 Caffè Due · Görükle, Bursa<br>Bu sayfa bir satış örneğidir, kafenin resmi sitesi değildir.</footer>
+<div class="fab">
+  <a class="tel" href="tel:+905455718159" aria-label="Ara"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
+  <a class="wa" href="https://wa.me/905455718159" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+</div>
+<script>
+const M={
+k:[["Türk Kahvesi",140],["Espresso",130],["Americano",190],["Filtre Kahve",185],["Latte",190],["Cappuccino",190],["Flat White",205],["Cortado",185],["Mocha",215],["White Mocha",215],["V60",260],["Chemex",260]],
+m:[["Matcha Latte",250],["Straw Foam Matcha",310],["Spring Mango Matcha",310],["Salted Cream Matcha",310],["Lavender Matcha",310],["Coconut Matcha Cloud",325],["Date Cream Matcha",310],["Einspanner Matcha Cloud",310]],
+s:[["Ice Americano",195],["Ice Latte",215],["Ice Mocha",245],["Cold Brew",275],["Japanese Cold Brew",275],["Due Lime",260],["Fire Due",260],["Hi! Berry",300],["Jumanji",260],["Mango Lemonade",260]],
+y:[["Brownie",260],["Cookie",205],["Magnolia",260],["Cream Puff",310],["Anadolu Sandviç",290],["Akdeniz Sandviç",290],["Füme Hindi Sandviç",310],["Füme Et Sandviç",340]]};
+const G=document.getElementById('mgrid');
+function show(t){G.innerHTML=M[t].map(([n,p])=>'<div class="mi"><b>'+n+'</b><span class="ln"></span><span class="p">'+p+' ₺</span></div>').join('')}
+show('k');
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));show(b.dataset.t)});
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+(function(){const c=document.getElementById('qr').getContext('2d'),n=29,col='#1d2b22';c.fillStyle='#fff';c.fillRect(0,0,n,n);c.fillStyle=col;
+let s=23;const r=()=>{s=(s*9301+49297)%233280;return s/233280};
+for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(r()>.52)c.fillRect(x,y,1,1);
+[[0,0],[n-7,0],[0,n-7]].forEach(([x,y])=>{c.fillStyle='#fff';c.fillRect(Math.max(0,x-1),Math.max(0,y-1),9,9);c.fillStyle=col;c.fillRect(x,y,7,7);c.fillStyle='#fff';c.fillRect(x+1,y+1,5,5);c.fillStyle=col;c.fillRect(x+2,y+2,3,3)})})();
+</script>
+</body>
+</html>
