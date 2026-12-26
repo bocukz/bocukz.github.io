@@ -16,4 +16,4 @@
 
 Each theme has wide buttons, 24 icon buttons, English and Turkish labels, and normal, pressed and disabled looks. PNG and SVG.
 
-More from bocukz: [games and game kits](https://bocukz.github.io/doner-ustasi/oyunlar/)
+More from bocukz: [games and game kits](https://bocukz.github.io/oyunlar/)
