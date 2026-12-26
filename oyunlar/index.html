@@ -55,6 +55,12 @@
     background:rgba(139,92,246,.2);color:#cdb8ff;border:1px dashed rgba(139,92,246,.6);
   }
   .soon{opacity:.85}
+  .film{display:block;padding:16px}
+  .film video{display:block;width:100%;max-width:330px;aspect-ratio:9/16;margin:0 auto 14px;border-radius:16px;background:#000}
+  .film h3{font-size:1.25rem;margin-bottom:4px}
+  .film p{color:var(--muted);font-size:.92rem;line-height:1.4}
+  .film small{display:block;color:var(--muted);font-size:.72rem;margin-top:10px;line-height:1.4}
+  .film small a{color:inherit}
   .yt{
     display:flex;align-items:center;justify-content:center;gap:10px;margin-top:28px;padding:14px;
     border-radius:16px;background:var(--purple);color:#fff;text-decoration:none;font-weight:700;
@@ -91,6 +97,14 @@
   </a>
 
   <h2>⏳ Yakında</h2>
+
+  <div class="card film" id="bursa">
+    <video controls playsinline preload="none" poster="bursa/kapak.jpg" src="bursa/tanitim.mp4" aria-label="Grand Bursa Avenue tanıtım videosu"></video>
+    <h3>Grand Bursa Avenue</h3>
+    <p>Gerçek Bursa haritasında açık dünya oyunu: Heykel, Ulu Cami, Tophane, Yeşil Türbe, BursaRay ve daha fazlası.</p>
+    <span class="tag">Yapım aşamasında</span>
+    <small>Harita: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> katkıda bulunanlar. Araba modeli: <a href="https://sketchfab.com/DanielZhabotinsky" target="_blank" rel="noopener">Daniel Zhabotinsky</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.tr" target="_blank" rel="noopener">CC BY 4.0</a>).</small>
+  </div>
 
   <div class="card soon">
     <div class="icon i3">🧊</div>
